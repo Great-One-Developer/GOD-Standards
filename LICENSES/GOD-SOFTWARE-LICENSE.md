@@ -2,8 +2,8 @@
 
 ## GOD-SAL — Version 1.0
 
-**Copyright ©2025 GOD (Great One Developer). All rights reserved.**
-**Effective Date:** 28/12/2026
+**Copyright ©2026 GOD (Great One Developer). All rights reserved.**
+**Effective Date:** 28 December 2026
 
 ***
 
@@ -165,7 +165,7 @@ Where a separate agreement explicitly conflicts with this License, the separate 
 
 ## 17\. Applicable Law
 
-This License shall be interpreted in accordance with the applicable laws of [JURISDICTION], subject to any mandatory legal provisions that apply.
+This License shall be interpreted in accordance with the applicable laws of Islamic Republic of Iran, subject to any mandatory legal provisions that apply.
 Any disputes arising from this License shall be handled by the competent courts or dispute-resolution authorities under the applicable law.
 
 ## 18\. Contact and Permission Requests
