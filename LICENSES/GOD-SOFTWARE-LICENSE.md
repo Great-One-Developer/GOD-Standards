@@ -1,6 +1,5 @@
 # GOD SOFTWARE ACCESS LICENSE
-
-## GOD-SAL — Version 1.0
+## GOD-SAL — Version 1.1
 
 **Document Status:** Published — General License Framework  
 **Version:** 1.0  
@@ -9,7 +8,9 @@
 **Rights Holder / Authorized Licensor:** Yousef Yousefi, only to the extent of the rights actually owned or lawfully controlled for the relevant Product  
 **GOD Identity:** Great One Developer (GOD), currently operating as a group and brand and not as a separately registered legal entity
 
-> **Publication and scope notice:** This document is the published general license framework for GOD products that expressly adopt GOD-SAL. It does not, by itself, grant permission to use a particular Product. For each Product, the applicable Rights Holder and Licensee must execute GOD-SAL in the manner required by Section 4, together with the completed Product-Specific Terms. Product-Specific Terms determine the permissions and commercial conditions for that Product. This framework has not been independently reviewed by legal counsel; its application remains subject to mandatory law and the executed terms for each Product.
+> **Publication and scope notice:** This document is the published general license framework for GOD products that expressly adopt GOD-SAL. It does not, by itself, grant permission to use a particular Product. For each Product, the applicable Rights Holder and Licensee must complete the applicable acceptance process under Section 4, together with the completed Product-Specific Terms. Product-Specific Terms determine the permissions and commercial conditions for that Product.
+
+This framework has not been independently reviewed by legal counsel; its application remains subject to mandatory law and the applicable terms for each Product.
 
 ---
 
@@ -19,9 +20,9 @@
 
 1.2. This License applies only to the portions of a Product for which the relevant Rights Holder is legally entitled to grant the relevant permissions. Third-party materials and separately licensed components remain subject to their own licenses, notices, and agreements.
 
-1.3. A Product is covered by this License only where its official product page, repository, documentation, accompanying notice, or executed agreement expressly identifies GOD-SAL and the applicable version.
+1.3. A Product is covered by this License only where its official product page, repository, documentation, accompanying notice, or applicable agreement expressly identifies GOD-SAL and the applicable version.
 
-1.4. Product-Specific Terms, commercial license terms, subscription conditions, warranty notices, or separate written agreements may supplement or vary this License for a particular Product or transaction. They must identify their scope and relationship to this License and must be made available to the Licensee before execution.
+1.4. Product-Specific Terms, commercial license terms, subscription conditions, warranty notices, or separate written agreements may supplement or vary this License for a particular Product or transaction. They must identify their scope and relationship to this License and must be made available to the Licensee before acceptance.
 
 1.5. GOD-SAL is a proprietary software access license. It is not an OSI-approved Open Source license and does not grant unrestricted rights to use, modify, redistribute, or commercially exploit a Product.
 
@@ -44,7 +45,8 @@ For this License:
 - **Redistribution** means providing, publishing, sharing, sublicensing, selling, or otherwise making a Product or a copy available to another person.
 - **Written Permission** means explicit authorization recorded in a durable written form and approved by the Authorized Licensor or another person with valid authority for the relevant Product. Where this License requires execution or signature, an informal message or unsigned communication is not sufficient.
 - **Electronic Signature** means an electronic mark or process logically associated with an electronic record and used to identify the signatory and indicate the signatory's intention to sign, subject to the requirements of applicable law.
-- **Executed License Record** means the retained copy of the exact License version, Product-Specific Terms, identity of the Licensee and signatory, evidence of the signature, and the date and time of execution.
+- **Acceptance Record** means a record reasonably sufficient to establish which License and Product-Specific Terms were presented and accepted, by whom or through which account or transaction where applicable, and when and how acceptance occurred. The level of detail required depends on the Product, transaction, and applicable law.
+- **Executed License Record** means the retained copy of the exact License version, Product-Specific Terms, identity of the Licensee and signatory, evidence of the signature, and the date and time of execution, where formal execution or signature is required.
 - **Territory** means the country, countries, or geographic area in which the relevant Product permissions may be exercised.
 - **Third-Party Component** means software, code, library, framework, asset, data, service, or other material owned or licensed by a party other than the relevant GOD Rights Holder.
 - **Calendar Day** means any day on the calendar, including weekends and public holidays.
@@ -64,31 +66,23 @@ For this License:
 
 3.6. Membership in GOD, contribution to a Product, or publication under the GOD brand does not by itself determine ownership. Ownership and contribution rights must be established by the applicable agreements and records.
 
-## 4. Execution, Signature, and License Records
+## 4. Acceptance, Execution, and License Records
 
-4.1. **Execution is required for every Product.** No permission under GOD-SAL is granted until the relevant Rights Holder or Authorized Licensor and the Licensee have executed this License for the Product by either:
-- an Electronic Signature process accepted for the relevant transaction; or
-- a separate written agreement signed by the parties that expressly incorporates or identifies this License, its version, and the applicable Product-Specific Terms.
+4.1. **Acceptance is required for every Product, but the required acceptance method depends on the nature of the Product, the transaction, and applicable law.** GOD-SAL does not impose a universal requirement for a digital signature or separately signed agreement on every Product. The applicable Product-Specific Terms must identify the acceptance method required for that Product.
 
-4.2. A download, installation, account creation, payment, website visit, or ordinary click on an acceptance checkbox does not, by itself, replace the signature or separately executed agreement required by Section 4.1. A digital workflow may be used only where it forms part of an Electronic Signature process intended to identify the signatory, record the signatory's intention to sign, associate the signature with the exact documents, and preserve reliable evidence of execution.
+4.2. **Free, Offline, and Non-Transactional Products.** For a Product that is provided free of charge, operates offline, and does not include in-application payments, purchases, subscriptions, or another online transaction, acceptance may be obtained through a clear and affirmative action by the User, such as selecting an unchecked acceptance option or confirming an acceptance notice before first use. A digital signature or separately signed agreement is not ordinarily required for this category, unless mandatory law or the specific circumstances require a stronger method.
 
-4.3. Before execution, the Licensee must be given access to the exact version of this License and all applicable Product-Specific Terms. Any external document incorporated by reference must be clearly identified, accessible, and sufficiently specific that the Licensee can determine the terms being accepted.
+4.3. **Paid Products and Products with In-Application Payments.** Where a Product is sold, offered through a paid subscription, or includes in-application purchases or other payment transactions, the acceptance process must be appropriate to the transaction. The applicable terms must be presented before the User completes the relevant purchase, payment, or subscription. The acceptance and transaction records should reasonably identify the applicable terms, the relevant transaction, and the time of acceptance. A digital signature is not automatically required solely because a Product has a price or payment feature; any stronger execution requirement must arise from the applicable agreement, transaction, or law.
 
-4.4. The Executed License Record should preserve, as applicable:
-- the exact GOD-SAL version and Product-Specific Terms accepted;
-- the Product name, identifier, and version or release covered;
-- the identity of the Licensee and the signatory;
-- evidence that the signatory had authority to bind the Licensee, where the Licensee is an organization;
-- the Electronic Signature or signed agreement and the signatory's clear intention to execute it;
-- the date and time of execution and the method used to authenticate or identify the signatory; and
-- a durable copy or exact representation of the documents as executed, with appropriate integrity and access protections.
+4.4. **Online Services and Hosted Products.** Where a Product operates as an online service, hosted platform, or service involving accounts, ongoing access, online transactions, or continuing contractual obligations, its Product-Specific Terms must establish an appropriate acceptance and recordkeeping process. This may include affirmative online acceptance, account-linked records, transaction records, or an Electronic Signature process where appropriate or legally required. The process must make the applicable terms available before the User becomes bound by them.
 
-4.5. The Rights Holder or Authorized Licensor must retain the Executed License Record for a period reasonably appropriate to the Product, transaction, applicable limitation periods, and mandatory law. The Licensee must be provided with a durable copy of the executed License and Product-Specific Terms, or a means to download and retain that copy. Personal data included in the record must be limited to what is reasonably necessary for execution, administration, and lawful enforcement, and must be protected and retained in accordance with applicable data-protection and privacy requirements.
+4.5. **Commercial, Organizational, and Individually Negotiated Agreements.** Where a Product is licensed for commercial or organizational use, supplied to a client, or provided under individually negotiated conditions, the parties must use the acceptance or execution method specified in the applicable commercial terms or separate agreement. A written agreement or Electronic Signature may be required where the nature of the transaction, the parties' obligations, or applicable law makes it appropriate or necessary.
 
-4.6. Where applicable law requires or gives special evidentiary effect to a secure Electronic Signature or secure electronic record, the execution and retention process must satisfy those legal requirements. This License does not declare that every electronic checkbox, typed name, or ordinary click automatically qualifies as a secure Electronic Signature.
+4.6. **Presentation and Evidence of Acceptance.** Regardless of the acceptance method, the User must be given access to the applicable GOD-SAL version and all relevant Product-Specific Terms before acceptance. The Rights Holder or Authorized Licensor should retain an Acceptance Record proportionate to the Product and transaction. Where formal execution or signature is required, the record must also satisfy the requirements for an Executed License Record. Personal data included in any record must be limited to what is reasonably necessary and protected in accordance with applicable data-protection and privacy requirements.
 
-4.7. Any material change to permissions, restrictions, fees, responsibilities, remedies, Territory, or other essential Product-Specific Terms must be executed by the parties in the required manner before it applies to an existing Licensee, unless a valid agreement or mandatory law permits another procedure.
+4.7. **Legal Requirements and Electronic Signatures.** Nothing in this Section declares that an ordinary checkbox, click, typed name, or other acceptance action automatically qualifies as an Electronic Signature or satisfies every legal formality. Where applicable law requires a particular signature, secure electronic record, written instrument, or other formal procedure, that requirement must be followed. An ordinary affirmative acceptance may nevertheless be used where it is legally sufficient for the relevant Product and transaction.
 
+4.8. **Changes to Accepted Terms.** Any material change to permissions, restrictions, fees, responsibilities, remedies, Territory, or other essential Product-Specific Terms must be presented to affected Licensees and accepted through a method appropriate to the nature of the change and the original transaction, unless a valid agreement or mandatory law permits another procedure. A material change must not be treated as automatically accepted merely because a new version has been published or made available.
 ## 5. License Grant and Product-Specific Scope
 
 5.1. Subject to execution under Section 4, payment of applicable fees, and compliance with this License and the Product-Specific Terms, the Rights Holder grants the Licensee a limited, non-exclusive permission to exercise only the rights expressly stated for the relevant Product.
