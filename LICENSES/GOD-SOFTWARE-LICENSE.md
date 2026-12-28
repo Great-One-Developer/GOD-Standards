@@ -2,7 +2,7 @@
 ## GOD-SAL — Version 1.1
 
 **Document Status:** Published — General License Framework  
-**Version:** 1.0  
+**Version:** 1.1  
 **Publication Date:** 28 December 2026  
 **Last Updated:** 28 December 2026  
 **Rights Holder / Authorized Licensor:** Yousef Yousefi, only to the extent of the rights actually owned or lawfully controlled for the relevant Product  
@@ -395,4 +395,4 @@ The actual Rights Holder for a particular Product, the scope of rights licensed,
 
 ---
 
-**End of GOD Software Access License (GOD-SAL) — Version 1.0 — Published General Framework**
+**End of GOD Software Access License (GOD-SAL) — Version 1.1 — Published General Framework**
