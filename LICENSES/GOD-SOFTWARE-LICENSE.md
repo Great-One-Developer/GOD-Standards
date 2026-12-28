@@ -85,7 +85,7 @@ For this License:
 4.8. **Changes to Accepted Terms.** Any material change to permissions, restrictions, fees, responsibilities, remedies, Territory, or other essential Product-Specific Terms must be presented to affected Licensees and accepted through a method appropriate to the nature of the change and the original transaction, unless a valid agreement or mandatory law permits another procedure. A material change must not be treated as automatically accepted merely because a new version has been published or made available.
 ## 5. License Grant and Product-Specific Scope
 
-5.1. Subject to execution under Section 4, payment of applicable fees, and compliance with this License and the Product-Specific Terms, the Rights Holder grants the Licensee a limited, non-exclusive permission to exercise only the rights expressly stated for the relevant Product.
+5.1. Subject to acceptance under Section 4, payment of applicable fees, and compliance with this License and the Product-Specific Terms, the Rights Holder grants the Licensee a limited, non-exclusive permission to exercise only the rights expressly stated for the relevant Product.
 
 5.2. The Product-Specific Terms must determine, as applicable:
 - the permitted Territory;
