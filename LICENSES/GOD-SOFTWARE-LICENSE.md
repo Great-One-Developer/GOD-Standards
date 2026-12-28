@@ -1,182 +1,404 @@
-# GOD SOFTWARE LICENSE
+# GOD SOFTWARE ACCESS LICENSE
 
 ## GOD-SAL — Version 1.0
 
-**Copyright ©2026 GOD (Great One Developer). All rights reserved.**
-**Effective Date:** 28 December 2026
+**Document Status:** Published — General License Framework  
+**Version:** 1.0  
+**Publication Date:** 28 December 2026  
+**Last Updated:** 28 December 2026  
+**Rights Holder / Authorized Licensor:** Yousef Yousefi, only to the extent of the rights actually owned or lawfully controlled for the relevant Product  
+**GOD Identity:** Great One Developer (GOD), currently operating as a group and brand and not as a separately registered legal entity
 
-***
+> **Publication and scope notice:** This document is the published general license framework for GOD products that expressly adopt GOD-SAL. It does not, by itself, grant permission to use a particular Product. For each Product, the applicable Rights Holder and Licensee must execute GOD-SAL in the manner required by Section 4, together with the completed Product-Specific Terms. Product-Specific Terms determine the permissions and commercial conditions for that Product. This framework has not been independently reviewed by legal counsel; its application remains subject to mandatory law and the executed terms for each Product.
 
-## 1\. Purpose and Scope
+---
 
-The GOD Software License (GOD-SAL) establishes the general terms and conditions governing the access, use, modification, and distribution of software products and related materials published by GOD (Great One Developer).
-This License is intended to serve as the general licensing framework for GOD software products.
-A product is subject to this License only when its official repository, documentation, or licensing notice explicitly identifies GOD-SAL as its applicable license.
-Product-specific licensing terms may supplement this License or establish different terms where expressly stated.
+## 1. Purpose and Scope
 
-## 2\. Definitions
+1.1. This GOD Software Access License (the **"License"** or **"GOD-SAL"**) establishes the general terms under which an individual or organization may access, use, study, modify, or redistribute a software product or related material that expressly identifies this License as applicable.
 
-For the purposes of this License:
+1.2. This License applies only to the portions of a Product for which the relevant Rights Holder is legally entitled to grant the relevant permissions. Third-party materials and separately licensed components remain subject to their own licenses, notices, and agreements.
 
-* **GOD:** Great One Developer, the project group or rights holder responsible for the relevant software product.
-* **Product:** Any software, application, program, tool, library, or related material explicitly distributed under this License.
-* **User:** Any individual or organization accessing or using a Product.
-* **Personal Use:** Use by an individual for private purposes, learning, experimentation, or personal development, without organizational or commercial deployment.
-* **Non-Commercial Use:** Use that is not intended to generate revenue, provide commercial services, support business operations, or create commercial value for an organization.
-* **Organizational Use:** Use within or on behalf of a company, institution, business, organization, or other collective entity, whether or not money is exchanged.
-* **Commercial Use:** Use intended to generate revenue, support a commercial activity, provide paid services, or create commercial value.
-* **Modified Version:** Any version of a Product that has been altered, adapted, extended, or otherwise changed.
-* **Written Permission:** Explicit authorization provided by GOD through an official written communication or another verifiable method accepted by GOD.
+1.3. A Product is covered by this License only where its official product page, repository, documentation, accompanying notice, or executed agreement expressly identifies GOD-SAL and the applicable version.
 
-## 3\. Permitted Personal and Non\-Commercial Use
+1.4. Product-Specific Terms, commercial license terms, subscription conditions, warranty notices, or separate written agreements may supplement or vary this License for a particular Product or transaction. They must identify their scope and relationship to this License and must be made available to the Licensee before execution.
 
-Unless a Product-specific notice states otherwise, users are permitted to:
+1.5. GOD-SAL is a proprietary software access license. It is not an OSI-approved Open Source license and does not grant unrestricted rights to use, modify, redistribute, or commercially exploit a Product.
 
-1. Access and use the Product for personal and non-commercial purposes.
-2. Study, inspect, and learn from the Product.
-3. Modify, adapt, and develop the Product for personal and non-commercial purposes.
-4. Create derivative or modified versions for personal and non-commercial purposes.
-5. Share and redistribute the original or modified versions for non-commercial purposes, subject to the conditions in this License.
+1.6. Nothing in this License grants rights beyond those actually owned or lawfully controlled by the relevant Rights Holder or Authorized Licensor.
 
-These permissions do not grant any right to use the Product for organizational or commercial purposes.
+## 2. Definitions
 
-## 4\. Redistribution and Attribution
+For this License:
 
-Users may redistribute original or modified versions of a Product for non-commercial purposes, provided that:
+- **GOD** means Great One Developer, the project group and brand currently operated by its founder. GOD is not represented by this License as a separately registered legal entity.
+- **Authorized Licensor** means Yousef Yousefi, or another person expressly authorized in writing for a specific Product, acting only within the rights and authority actually held or lawfully granted to that person.
+- **Rights Holder** means the person or entity that owns or lawfully controls the relevant rights in a Product or a separable part of it.
+- **Product** means the software, application, program, tool, library, documentation, or other material that expressly identifies GOD-SAL as its applicable license.
+- **Product-Specific Terms** means the product notice, commercial license, subscription terms, warranty notice, addendum, or other written terms designated for a Product. They must specify the matters that this License requires to be determined separately for that Product.
+- **User** or **Licensee** means the individual or organization receiving permission to use a Product.
+- **Personal Use** means use by an individual for private, personal, non-organizational, and non-commercial purposes.
+- **Organizational Use** means use within, for, or on behalf of a company, institution, business, association, team, or other organized body, whether or not money is exchanged.
+- **Commercial Use** means use intended to generate revenue, provide paid services, support a business activity, or otherwise create commercial value.
+- **Modification** means changing, adapting, correcting, translating, extending, or otherwise altering a Product.
+- **Redistribution** means providing, publishing, sharing, sublicensing, selling, or otherwise making a Product or a copy available to another person.
+- **Written Permission** means explicit authorization recorded in a durable written form and approved by the Authorized Licensor or another person with valid authority for the relevant Product. Where this License requires execution or signature, an informal message or unsigned communication is not sufficient.
+- **Electronic Signature** means an electronic mark or process logically associated with an electronic record and used to identify the signatory and indicate the signatory's intention to sign, subject to the requirements of applicable law.
+- **Executed License Record** means the retained copy of the exact License version, Product-Specific Terms, identity of the Licensee and signatory, evidence of the signature, and the date and time of execution.
+- **Territory** means the country, countries, or geographic area in which the relevant Product permissions may be exercised.
+- **Third-Party Component** means software, code, library, framework, asset, data, service, or other material owned or licensed by a party other than the relevant GOD Rights Holder.
+- **Calendar Day** means any day on the calendar, including weekends and public holidays.
+- **Receipt of Notice** means the date on which delivery of a notice to the Licensee is confirmed or is otherwise deemed received under the applicable law or the agreed notice procedure.
 
-1. GOD's original copyright notices and licensing references are retained.
-2. GOD and the original Product are appropriately credited.
-3. Modified versions are clearly identified as modified or unofficial versions.
-4. The redistribution does not falsely imply that the modified version is an official release or is endorsed by GOD.
-5. A reference to the original GOD repository or official product page is included where reasonably possible.
-6. The redistribution does not remove or misrepresent the rights of third-party components.
+## 3. Ownership and Authority to License
 
-Users are not required by this License to publicly disclose the source code of their personal modifications solely because they have modified a Product.
-Redistribution does not grant permission for commercial or organizational use.
+3.1. This License grants permissions only. It does not transfer ownership of a Product, copyright, source code, trademark, design, or other intellectual property to the User.
 
-## 5\. Organizational and Commercial Use
+3.2. GOD's name, branding, publication of a Product, payment collection, or involvement in its development does not by itself establish that GOD owns every right in that Product.
 
-Any organizational or commercial use of a Product requires prior written permission from GOD.
-This requirement applies regardless of whether the use generates direct revenue or involves payment.
-Examples of restricted activities include:
+3.3. The creators, authors, economic-rights holders, publisher, brand owner, and Authorized Licensor may be different persons. The relevant Product notice or separate agreement must identify the Rights Holder and licensing authority where necessary to establish the rights being granted.
 
-* Internal use within a company or organization.
-* Integration into a commercial product or service.
-* Use as part of a paid development or service offering.
-* Selling or commercially distributing a Product or a version derived from it.
-* Providing access to the Product as part of a paid service.
-* Using the Product to support business operations or organizational activities.
+3.4. The Authorized Licensor may grant permissions only to the extent the relevant rights are owned or lawfully controlled by that person or are covered by valid authorization from the actual Rights Holder.
 
-The fact that a Product is available free of charge does not automatically authorize organizational or commercial use.
-GOD may approve such use under specific conditions, including payment, collaboration, attribution, or other mutually agreed arrangements.
+3.5. No permission in this License extends to a Third-Party Component beyond the rights granted under that component's own license or agreement.
 
-## 6\. Product Pricing\, Purchases\, and Subscriptions
+3.6. Membership in GOD, contribution to a Product, or publication under the GOD brand does not by itself determine ownership. Ownership and contribution rights must be established by the applicable agreements and records.
 
-Where a Product is offered as a paid product or requires a subscription:
+## 4. Execution, Signature, and License Records
 
-1. Users must pay the applicable purchase price before using the Product under the relevant paid offering.
-2. Applicable subscription fees and renewal charges must be paid according to the published terms.
-3. A collaboration proposal or non-monetary agreement does not automatically replace purchase fees or subscription payments.
-4. Any exception, discount, waiver, or alternative arrangement must be explicitly approved by GOD.
+4.1. **Execution is required for every Product.** No permission under GOD-SAL is granted until the relevant Rights Holder or Authorized Licensor and the Licensee have executed this License for the Product by either:
+- an Electronic Signature process accepted for the relevant transaction; or
+- a separate written agreement signed by the parties that expressly incorporates or identifies this License, its version, and the applicable Product-Specific Terms.
 
-Purchasing a Product or subscribing to a service does not automatically grant organizational, commercial, redistribution, or sublicensing rights beyond the permissions expressly included in the applicable purchase or subscription terms.
+4.2. A download, installation, account creation, payment, website visit, or ordinary click on an acceptance checkbox does not, by itself, replace the signature or separately executed agreement required by Section 4.1. A digital workflow may be used only where it forms part of an Electronic Signature process intended to identify the signatory, record the signatory's intention to sign, associate the signature with the exact documents, and preserve reliable evidence of execution.
 
-## 7\. Non\-Monetary Collaboration and Special Agreements
+4.3. Before execution, the Licensee must be given access to the exact version of this License and all applicable Product-Specific Terms. Any external document incorporated by reference must be clearly identified, accessible, and sufficiently specific that the Licensee can determine the terms being accepted.
 
-GOD may authorize the use of a Product through a non-monetary collaboration or another mutually agreed arrangement.
-Where GOD agrees to permit use without additional monetary compensation, the User must first coordinate with GOD and obtain explicit approval for the proposed arrangement.
-Depending on the Product and the circumstances, such arrangements may include:
+4.4. The Executed License Record should preserve, as applicable:
+- the exact GOD-SAL version and Product-Specific Terms accepted;
+- the Product name, identifier, and version or release covered;
+- the identity of the Licensee and the signatory;
+- evidence that the signatory had authority to bind the Licensee, where the Licensee is an organization;
+- the Electronic Signature or signed agreement and the signatory's clear intention to execute it;
+- the date and time of execution and the method used to authenticate or identify the signatory; and
+- a durable copy or exact representation of the documents as executed, with appropriate integrity and access protections.
 
-* Collaboration with GOD.
-* Appropriate acknowledgment or attribution.
-* Promotion or introduction of GOD or its Products.
-* Project support or technical contributions.
-* Other forms of cooperation agreed upon by both parties.
+4.5. The Rights Holder or Authorized Licensor must retain the Executed License Record for a period reasonably appropriate to the Product, transaction, applicable limitation periods, and mandatory law. The Licensee must be provided with a durable copy of the executed License and Product-Specific Terms, or a means to download and retain that copy. Personal data included in the record must be limited to what is reasonably necessary for execution, administration, and lawful enforcement, and must be protected and retained in accordance with applicable data-protection and privacy requirements.
 
-The exact nature, scope, duration, and conditions of the arrangement must be agreed upon in advance.
-For paid Products, applicable purchase fees and subscription charges remain payable unless GOD explicitly agrees otherwise.
-For free Products, the absence of a monetary price does not remove the requirement to obtain approval for organizational or commercial use.
-No non-monetary arrangement grants additional rights unless those rights are explicitly included in the agreement.
+4.6. Where applicable law requires or gives special evidentiary effect to a secure Electronic Signature or secure electronic record, the execution and retention process must satisfy those legal requirements. This License does not declare that every electronic checkbox, typed name, or ordinary click automatically qualifies as a secure Electronic Signature.
 
-## 8\. Ownership and Intellectual Property
+4.7. Any material change to permissions, restrictions, fees, responsibilities, remedies, Territory, or other essential Product-Specific Terms must be executed by the parties in the required manner before it applies to an existing Licensee, unless a valid agreement or mandatory law permits another procedure.
 
-This License does not transfer ownership of any Product or its intellectual property to the User.
-All rights, title, and interest in the portions of a Product owned or lawfully controlled by GOD remain with GOD or their respective rights holders.
-Users retain ownership of their independently created contributions and modifications to the extent permitted by applicable law. However, their use and distribution of any GOD-owned portions remain subject to this License.
-This License does not grant ownership of third-party materials or components included in a Product.
-GOD does not claim ownership of materials that it does not own or have the legal authority to license.
+## 5. License Grant and Product-Specific Scope
 
-## 9\. Third\-Party Components
+5.1. Subject to execution under Section 4, payment of applicable fees, and compliance with this License and the Product-Specific Terms, the Rights Holder grants the Licensee a limited, non-exclusive permission to exercise only the rights expressly stated for the relevant Product.
 
-A Product may contain or depend on third-party software, libraries, assets, tools, or other materials.
-Such components remain subject to their respective licenses and terms.
-The applicable third-party notices and license information should be provided in the Product's accompanying documentation, such as `THIRD-PARTY-NOTICES.txt`, where applicable.
-Nothing in GOD-SAL overrides or replaces the licensing conditions of third-party components.
-If a third-party license grants rights that differ from this License, the applicable third-party license governs the relevant third-party component.
+5.2. The Product-Specific Terms must determine, as applicable:
+- the permitted Territory;
+- the term or duration of the permission;
+- the permitted use category, including Personal, Organizational, or Commercial Use;
+- the number of authorized users, devices, installations, instances, or environments;
+- permitted platforms, deployment locations, and access methods;
+- whether Modification, redistribution, integration, or customer delivery is allowed;
+- whether source code is included and under what delivery and access conditions; and
+- any Product-specific fees, service levels, warranty, liability cap, or additional restrictions.
 
-## 10\. GOD Name\, Brand\, and Trademarks
+5.3. Territory must be specified separately for each Product. No worldwide or other geographic permission is implied merely because a Product is available online. If the Territory is not identified before execution, the parties must clarify it in writing before the License becomes effective for that Product.
 
-This License does not grant permission to use GOD's name, logo, trademarks, visual identity, or other protected brand assets in a manner that implies official endorsement, affiliation, or authorization.
-Users may provide factual attribution to GOD and identify the original Product, provided that such references are accurate and do not mislead others.
-Any broader use of GOD's branding or identity requires separate permission from GOD.
+5.4. A Product's duration, permitted number of devices or users, and other scope limits must not be inferred where the Product-Specific Terms are silent on a matter that requires a defined limit. The parties must clarify any essential scope term before execution.
 
-## 11\. Restrictions
+5.5. The License is non-transferable except as expressly permitted under Section 18. It may be suspended or terminated only in accordance with this License, the applicable Product-Specific Terms, and mandatory law.
 
-Unless explicitly authorized in writing by GOD or permitted by applicable law, Users must not:
+## 6. Default Personal and Non-Commercial Use
 
-1. Use a Product for organizational or commercial purposes without prior written permission.
-2. Sell, commercially distribute, or commercially sublicense a Product or a derivative version without authorization.
-3. Claim ownership of GOD-owned portions of a Product.
-4. Remove or falsify copyright, licensing, or attribution notices.
-5. Present unofficial modified versions as official GOD releases.
-6. Use GOD's name or branding to mislead users about the origin, ownership, or endorsement of a Product.
-7. Grant third parties rights that exceed the permissions granted under this License.
+6.1. Unless the executed Product-Specific Terms expressly state otherwise, an individual may access and use the Product for limited Personal Use: private, personal, non-organizational, and non-commercial purposes, within the specified Territory and any applicable scope limits. Product-Specific Terms may narrow or exclude this default permission, provided that the change is clearly disclosed before execution.
 
-## 12\. Termination
+6.2. The User may study, inspect, and learn from the Product within the limits of applicable law and any separate confidentiality or access restrictions.
 
-The permissions granted under this License automatically terminate if the User materially violates its terms.
-Upon termination, the User must stop the activities that are no longer authorized.
-GOD may reinstate permissions through explicit written authorization.
-Termination does not eliminate obligations or liabilities that arose before termination, to the extent permitted by applicable law.
+6.3. The User may modify the Product for the User's own Personal Use, to the extent the User has lawful access to the materials needed to make the modification, provided that the User does not thereby obtain a right to publish the modified version under the GOD name, commercially exploit it, or grant rights to others beyond this License.
 
-## 13\. Disclaimer of Warranty
+6.4. Personal permission does not authorize Organizational Use, Commercial Use, use in a customer project, or deployment as part of a business or institutional operation.
 
-Unless expressly stated otherwise in a separate written agreement, Products are provided on an "AS IS" and "AS AVAILABLE" basis.
-To the maximum extent permitted by applicable law, GOD makes no warranties, express or implied, regarding the Product's functionality, reliability, accuracy, suitability, availability, or fitness for a particular purpose.
-Users are responsible for evaluating the Product before relying on it.
+6.5. Educational and research uses are considered case by case unless the Product-Specific Terms expressly authorize them. No unconditional educational or research exception is created by this License.
 
-## 14\. Limitation of Liability
+## 7. Redistribution and Attribution
 
-To the maximum extent permitted by applicable law, GOD and its contributors shall not be liable for indirect, incidental, special, consequential, or punitive damages, or for loss of data, profits, revenue, or business opportunities arising from the use of or inability to use a Product.
-Nothing in this section excludes liability that cannot legally be excluded under applicable law.
+7.1. The original, unmodified Product may be redistributed only where the Product-Specific Terms expressly permit redistribution and the User complies with all of the following:
+- preserve the applicable copyright, ownership, license, and attribution notices;
+- identify the Product and its original source accurately;
+- preserve applicable Third-Party Component notices;
+- not imply that the redistribution is an official GOD publication or is endorsed by GOD unless expressly authorized; and
+- not remove or misrepresent the rights of any creator or Rights Holder.
 
-## 15\. Changes to This License
+7.2. Publishing or distributing a modified version under the GOD name, logo, or brand requires prior Written Permission from the Authorized Licensor and any other relevant Rights Holder.
 
-GOD may publish updated versions of GOD-SAL from time to time.
-Unless expressly stated otherwise, a new version does not automatically change the terms applicable to an already released Product version.
-The applicable license version for each Product should be identified in its official repository or accompanying documentation.
-Users should refer to the license version identified by the relevant Product when determining their rights and obligations.
+7.3. A modified version may be published under another name or brand only to the extent permitted by the applicable Product-Specific Terms and law. The publisher must disclose material modifications where required, preserve applicable ownership and attribution notices, and avoid suggesting that the modified version is an official GOD release.
 
-## 16\. Separate Agreements
+7.4. Redistribution does not grant Organizational Use, Commercial Use, resale, sublicensing, or customer-delivery rights unless those rights are expressly granted in an executed commercial license or separate agreement.
 
-GOD may enter into separate written agreements with individuals, developers, companies, institutions, or other organizations.
-Such agreements may grant additional permissions or establish alternative conditions for a specific Product or use case.
-Where a separate agreement explicitly conflicts with this License, the separate agreement governs the specific matter covered by that agreement.
+7.5. The User must not remove, obscure, or falsify ownership, copyright, license, or attribution notices, except to the extent an express executed agreement and applicable law permit the specific removal.
 
-## 17\. Applicable Law
+## 8. Organizational and Commercial Use
 
-This License shall be interpreted in accordance with the applicable laws of Islamic Republic of Iran, subject to any mandatory legal provisions that apply.
-Any disputes arising from this License shall be handled by the competent courts or dispute-resolution authorities under the applicable law.
+8.1. Organizational Use and Commercial Use are permitted only where the executed Product-Specific Terms or a separate executed commercial agreement expressly authorize the proposed use.
 
-## 18\. Contact and Permission Requests
+8.2. This requirement applies even if the Product is available free of charge and even if the proposed use does not generate direct revenue.
 
-For organizational use, commercial licensing, collaboration proposals, special permissions, or questions regarding this License, Users should contact GOD through its official communication channels.
-Official contact information:
+8.3. Restricted activities include, without limitation:
+- internal deployment within a company or organization;
+- use in business operations or institutional workflows;
+- integration into another commercial product or service;
+- use in a paid customer project or service offering;
+- providing access to the Product as part of a paid service;
+- selling or commercially distributing the Product or a modified version; and
+- commercially exploiting or reselling access to the Product.
 
-* **Website: [greatonedeveloper.ir](https://greatonedeveloper.ir/)**
-* **Email:** [great.one.developer@gmail.com](mailto:great.one.developer@gmail.com)
-* **Official Repository:** [Great-One-Developer](https://github.com/Great-One-Developer)
+8.4. The Authorized Licensor may approve a proposed use subject to conditions such as fees, attribution, collaboration, scope limits, reporting, support arrangements, or other obligations recorded in the executed terms.
 
-***
+8.5. Purchasing a Product or obtaining a subscription does not automatically grant Organizational Use, Commercial Use, redistribution, resale, or sublicensing rights beyond those expressly included in the executed purchase or subscription terms.
 
-**End of GOD Software License (GOD-SAL) — Version 1.0**
+## 9. Paid Products, Subscriptions, and Non-Monetary Collaboration
+
+9.1. Where a Product is offered for a fee or subscription, the User must pay the applicable purchase price, subscription fee, and renewal charges in accordance with the executed Product-Specific Terms or separate agreement.
+
+9.2. A collaboration proposal, promotional activity, contribution, or non-monetary arrangement does not automatically replace a purchase price or subscription fee.
+
+9.3. GOD may expressly approve a non-monetary arrangement or waive a fee. The User must obtain Written Permission and execute the required agreement before relying on such an arrangement.
+
+9.4. A non-monetary arrangement may include collaboration, attribution, promotion, technical contributions, project support, or another benefit agreed by the parties. Its scope, duration, deliverables, acceptance criteria, and conditions must be recorded in writing.
+
+9.5. For a free Product, free availability does not remove the requirement to obtain permission for Organizational Use or Commercial Use where Section 8 applies.
+
+9.6. No purchase, subscription, discount, waiver, or collaboration arrangement grants rights not expressly stated in the executed terms.
+
+## 10. Modification, Derivative Works, and Customer Projects
+
+10.1. Permission to modify a Product for Personal Use does not automatically authorize publication, redistribution, Commercial Use, customer delivery, or sublicensing of the modified version.
+
+10.2. Use of a Product or its code in a customer project, a revenue-generating project, or another product requires the applicable executed Written Permission or commercial agreement.
+
+10.3. Any agreement permitting integration, adaptation, derivative works, or customer delivery must identify the permitted scope, distribution model, attribution, branding, ownership of contributions, Territory, and any applicable fees or service obligations.
+
+10.4. The User must not represent a modified or independently maintained version as maintained, verified, supported, or approved by GOD unless GOD has expressly confirmed that status in writing.
+
+10.5. Independent analysis of a Product's general ideas, methods, workflows, functionality, or user experience does not by itself grant permission to copy source code, protected visual expression, proprietary assets, confidential information, or other protected materials. The relevant rights and legal restrictions must be assessed separately.
+
+## 11. Third-Party Components and Materials
+
+11.1. A Product may contain or depend on Third-Party Components. Those components remain subject to their own licenses, notices, and contractual conditions.
+
+11.2. GOD-SAL does not replace, override, or expand the rights granted by a Third-Party Component's license.
+
+11.3. GOD and the User may exercise rights in a Third-Party Component only to the extent permitted by the applicable license or written agreement. GOD cannot grant rights it does not own or control.
+
+11.4. The User must comply with applicable third-party attribution, notice, source-disclosure, distribution, and other license obligations.
+
+11.5. Product documentation may identify Third-Party Components and their licenses in a separate notice file, such as `THIRD-PARTY-NOTICES.txt`, where appropriate or required.
+
+11.6. A Product's acquisition or purchase does not automatically transfer copyright or grant redistribution, sublicensing, or modification rights in third-party materials.
+
+11.7. Use of GPL and other open-source components remains subject to the relevant license obligations. GOD's internal review or approval does not remove obligations owed to third-party rights holders.
+
+## 12. GOD Name, Brand, and Trademarks
+
+12.1. This License does not grant ownership of, or a general license to use, the GOD name, logo, trademarks, visual identity, or other brand assets.
+
+12.2. Factual attribution to GOD and identification of the original Product are permitted where accurate and non-misleading and do not imply endorsement.
+
+12.3. Any broader use of GOD branding, including use that suggests affiliation, endorsement, official publication, verification, or support, requires separate Written Permission.
+
+12.4. A User must not imply that GOD has approved, verified, warranted, maintained, or endorsed a modified or third-party publication unless GOD has expressly authorized that representation.
+
+## 13. Source Code, Delivery, and Access Materials
+
+13.1. GOD or the relevant Rights Holder is not required to provide source code, development files, build scripts, internal documentation, credentials, keys, or other non-public materials unless the applicable Product-Specific Terms or a separate executed agreement expressly includes them.
+
+13.2. Where source code is included, the Product-Specific Terms must identify the code or components delivered, the delivery method, access period, permitted use, applicable third-party materials, and any restrictions on copying, redistribution, or disclosure.
+
+13.3. Permission to modify a Product does not, by itself, create an obligation to deliver source code or grant access to materials that the Rights Holder is not authorized to disclose.
+
+13.4. The User must protect credentials, keys, access tokens, and other access materials and must not share them except as expressly permitted by the executed terms.
+
+## 14. Support, Updates, and Product Availability
+
+14.1. GOD is not required to provide support, maintenance, updates, hosting, backups, or continued availability unless such obligation is expressly stated in the Product-Specific Terms or a separate executed agreement.
+
+14.2. Any support or update commitment must identify its scope, duration, response conditions, service level, and applicable fees, where relevant.
+
+14.3. GOD or the relevant service provider may discontinue support or updates, subject to existing contractual commitments and mandatory law. Where GOD has undertaken to provide support or updates, GOD intends to give notice through its designated official communication channels when that service is discontinued.
+
+14.4. A third-party developer or collaborator may not continue presenting a Product as an official GOD-supported product after the relevant authorization or support arrangement ends, unless GOD expressly approves the continued branding and responsibilities in writing.
+
+## 15. Product-Specific Warranty
+
+15.1. Warranty coverage is determined separately for each Product. A Product may be supplied without an express performance warranty, with a limited warranty, or with specific feature or service guarantees, as stated in its Product-Specific Terms.
+
+15.2. Where GOD provides an express warranty, the applicable Product-Specific Terms must identify the features, functions, services, conditions, exclusions, and period covered.
+
+15.3. An express warranty applies only to the matters it specifically identifies. It must not be interpreted as a general promise that the entire Product will be error-free, uninterrupted, compatible with every device or environment, secure against every possible threat, or suitable for every purpose.
+
+15.4. Matters not expressly included in the applicable warranty are not covered by that express warranty. This does not exclude commitments stated elsewhere, mandatory consumer rights, or liabilities that cannot lawfully be excluded.
+
+15.5. Unless the applicable Product-Specific Terms state otherwise, warranty claims may be subject to reasonable technical investigation to verify the reported issue and determine its cause.
+
+15.6. Warranty exclusions relating to unauthorized or improper user modifications, use contrary to clearly communicated instructions, use outside disclosed supported conditions, or external services and components apply only to the extent the relevant cause actually contributed to the reported damage or failure. They do not automatically exclude responsibility for an original defect, a GOD-approved modification, or another independent cause.
+
+15.7. A warranty claim must not be rejected arbitrarily. The relevant cause should be assessed on available technical evidence, and no exclusion applies where mandatory law provides otherwise.
+
+## 16. Defect Reports, Technical Review, and Remedies
+
+16.1. A report of a defect, failure, or loss does not by itself establish that GOD or any other party is responsible. The issue may be investigated to identify its existence, technical cause, relevant warranty coverage, and any contributing user or third-party conduct.
+
+16.2. GOD or the party identified in the Product-Specific Terms must conduct a reasonable, documented technical review of a claim within the scope of its accepted responsibilities. The review should record the reported issue, relevant evidence, tests or checks performed, findings, and reasons for the decision, subject to legitimate confidentiality, security, and third-party rights.
+
+16.3. Responsibility is assessed according to the relevant written allocation of work, accepted duties, actual technical cause, breach or fault where relevant, and each party's causal contribution. Where multiple causes contributed, responsibility should be allocated according to their respective contributions and applicable law.
+
+16.4. A User's modification does not automatically make the User responsible for every later problem. Responsibility for damage caused by a modification is determined by whether the modification was authorized, how it was performed, the actual causal connection, and any concurrent contribution by an original defect, GOD-approved change, third-party component, or other party.
+
+16.5. The User may request a reasoned review of a technical determination and may provide additional evidence. GOD must consider relevant additional evidence and respond with its reasons, subject to reasonable operational and security limitations.
+
+16.6. Where a material technical dispute remains, the parties may appoint an independent technical reviewer only by mutual agreement. The parties must agree in writing on the reviewer's identity, scope, access to materials, confidentiality obligations, allocation of costs, and whether the reviewer's findings are advisory or binding. Neither party may unilaterally impose an independent reviewer. If the parties cannot agree on a reviewer, the dispute proceeds under the applicable dispute-resolution terms or mandatory law.
+
+16.7. Where a defect is verified and a remedy is owed by GOD or another responsible party under the applicable Product-Specific Terms or law, the available remedy depends on the Product, the nature and extent of the loss, the agreed allocation of responsibilities, and applicable law.
+
+16.8. Where appropriate, GOD may propose a service-based remedy, such as a subscription extension, a normally paid subscription provided at no charge, additional service time, or another suitable service benefit. A service-based remedy must be voluntarily accepted by the affected User.
+
+16.9. A service-based remedy may settle a particular claim only if the affected User voluntarily accepts it and the parties record in writing the issue being resolved, the agreed remedy, and the specific claims settled. If no suitable service-based remedy is available or accepted, the parties may consider monetary compensation or another remedy required or permitted by the applicable agreement and law.
+
+16.10. Acceptance of a remedy does not automatically waive unrelated, unknown, future, or legally non-waivable rights. Any release must be limited to the claims expressly identified and must be legally valid.
+
+## 17. Limitation of Liability
+
+17.1. Any exclusion or limitation of categories of loss, including indirect, incidental, special, punitive, or consequential losses or loss of profits, revenue, business opportunities, or data, must be expressly stated in the relevant Product-Specific Terms or a separate executed agreement. It applies only to the maximum extent permitted by applicable law and does not apply to liabilities that cannot lawfully be excluded or limited.
+
+17.2. **No universal monetary liability cap is established by this License.** Any monetary cap or formula must be determined separately for each Product and expressly stated in its Product-Specific Terms or a separate executed agreement. The applicable terms must identify the amount or calculation method, currency, relevant time period, whether claims are aggregated, the types of claims covered, and all applicable exceptions.
+
+17.3. For a paid Product, the parties may select a cap based on fees paid, a fixed amount, or another lawful method. The amount paid by a User during the preceding twelve months is not an automatic default formula and applies only if expressly selected in the Product-Specific Terms or separate agreement.
+
+17.4. For a free Product, no zero-value cap is created merely because the User paid no fee. A monetary cap may be set for that Product only if it is expressly stated and legally permissible. If no Product-specific cap is stated, this License does not create one.
+
+17.5. Any cap or exclusion must preserve liability that applicable law does not permit the parties to cap or exclude. The Product-Specific Terms must expressly identify any additional exceptions adopted for that Product, including any exception for intentional misconduct where applicable.
+
+17.6. The customer-facing responsibility structure for a Product developed or supplied by multiple persons or organizations must be determined in that Product's own executed terms or agreements. GOD-SAL does not impose a universal rule that GOD must always be the sole customer-facing responsible party or that each contributor must always deal directly with the customer.
+
+17.7. An internal allocation of responsibility among GOD, contributors, developers, publishers, and other collaborators does not automatically restrict a customer's or other third party's rights against any party under applicable law.
+
+## 18. Sublicensing and License Transfer
+
+18.1. A User may not sublicense or grant downstream rights unless the applicable commercial license or separate executed agreement expressly permits it.
+
+18.2. An ordinary Personal Use permission does not include sublicensing rights.
+
+18.3. GOD may grant sublicenses only to the extent that the relevant Rights Holder has authorized GOD to do so and the applicable third-party licenses permit it.
+
+18.4. A License is not transferable unless the relevant Product-Specific Terms permit transfer and the Authorized Licensor has reviewed and approved the transfer in writing.
+
+18.5. An approved transfer must identify whether it is complete or partial, the Product and License version, the rights and access transferred, any rights retained by the transferor, and the obligations accepted by the transferee.
+
+18.6. A License transfer does not transfer ownership of the underlying intellectual property unless a separate valid assignment expressly does so.
+
+18.7. GOD recognition, verification, quality assurance, warranty, support, or other assurances associated with the original Licensee do not automatically transfer to a subsequent holder. They apply to the transferee only where GOD expressly approves them in writing.
+
+18.8. Following a complete transfer, the transferor must cease exercising the rights and access expressly transferred. Following a partial transfer, the transferor loses only the rights and access expressly transferred or relinquished.
+
+## 19. Suspension and Termination
+
+19.1. Permissions under this License may be suspended or terminated where a User breaches this License or the applicable Product-Specific Terms. The nature, seriousness, duration, consequences, recurrence, and circumstances of each alleged breach must be assessed individually. This License does not establish a closed or automatic classification of all breaches as minor or serious.
+
+19.2. Where an alleged breach is reasonably capable of correction, GOD must provide written notice describing the conduct at issue, the relevant provision, the action reasonably required to remedy it, and the deadline for correction. The User must be given **seven (7) Calendar Days from Receipt of Notice** to remedy the breach, unless a longer period is required by law or agreed in writing.
+
+19.3. GOD may temporarily suspend the affected access or permissions immediately where reasonably necessary to address an urgent security threat, ongoing infringement or unauthorized distribution, unlawful conduct, material risk of harm to users or Rights Holders, or another serious and time-sensitive risk. An immediate suspension is a protective measure and is not, by itself, a final determination that a breach occurred or an automatic termination of the License. GOD should notify the User of the suspension and its general grounds as soon as reasonably practicable, subject to security and legal restrictions.
+
+19.4. If a curable breach is not remedied within the period stated in Section 19.2, GOD may terminate the affected permissions by written notice after reviewing the available facts and the User's response, if any.
+
+19.5. A breach that cannot reasonably be cured may justify termination without a cure period only after an individual review of the facts, the rights affected, proportionality, and applicable law, followed by written notice stating the decision and its grounds. Immediate termination must not be treated as automatic solely because GOD has received an allegation.
+
+19.6. Upon termination, the User must stop the activities and uses that are no longer authorized and comply with valid deletion, return, or access-revocation obligations applicable to the Product, subject to mandatory law and any express retention rights.
+
+19.7. Termination does not automatically require destruction of records or materials that the User is legally required or expressly permitted to retain. Any continued retention must not be treated as permission to continue using the Product.
+
+19.8. Rights and liabilities accrued before termination, and provisions intended by their nature to survive termination, remain effective to the extent permitted by law.
+
+19.9. GOD may reinstate a permission through explicit Written Permission or a new executed agreement.
+
+## 20. Refunds and Subscription Expiration
+
+20.1. Refund eligibility depends on the Product, purchase type, usage status, disclosed refund terms, the nature of the transaction, and applicable mandatory consumer law.
+
+20.2. Refund and cancellation conditions must be disclosed before purchase or execution where required by law. Nothing in this License limits a mandatory statutory right of withdrawal, refund, cancellation, or other consumer protection. Any applicable statutory period, commencement rule, and exception prevails over an inconsistent Product-Specific Term.
+
+20.3. When a subscription expires, subscription-dependent features or services may be disabled in accordance with the executed subscription terms, subject to existing obligations and mandatory law.
+
+20.4. Access to the User's own data and reasonable data-export options should remain available where technically and legally appropriate, subject to the Product's disclosed retention and deletion rules and mandatory law.
+
+20.5. A later change in a Product's public price or distribution model does not automatically reduce rights already granted under an existing valid License or agreement, unless the User accepts a new agreement or the original terms and applicable law provide otherwise.
+
+## 21. Changes to This License
+
+21.1. GOD may prepare and publish revised versions of GOD-SAL.
+
+21.2. Editorial or clarifying changes may be treated differently from material changes to permissions, restrictions, fees, responsibilities, remedies, Territory, duration, or other essential terms.
+
+21.3. A revised version does not automatically rewrite an existing executed agreement or previously granted License. Material changes apply to an existing Licensee only through a valid amendment or new execution process, or where the original agreement and applicable law permit that result.
+
+21.4. Each Product must identify the applicable GOD-SAL version and Product-Specific Terms. The Licensee must be able to access or retain the version applicable to the executed License.
+
+## 22. Separate Agreements and Document Relationship
+
+22.1. GOD or the relevant Rights Holder may enter into separate executed agreements with individuals, developers, companies, institutions, or other organizations.
+
+22.2. Separate agreements may grant additional permissions or establish different conditions for a particular Product, transaction, purchase, collaboration, or use case.
+
+22.3. Where a signed or otherwise valid separate agreement expressly conflicts with this License, the separate agreement governs only the specific matter and parties it expressly covers, subject to mandatory law and third-party rights.
+
+22.4. The GOD Collaboration Agreement governs the contractual relationship and allocation of duties among collaboration participants where executed. The GOD Intellectual Property Policy describes general internal principles and does not itself transfer ownership or replace a signed agreement.
+
+22.5. No provision in GOD-SAL grants a participant or User rights in materials owned by another person without the required authorization.
+
+## 23. Applicable Law and Dispute Resolution
+
+23.1. The governing law must be identified separately for each Product or transaction in the Product-Specific Terms or a separate executed agreement. GOD-SAL does not establish a single default governing law for all Products.
+
+23.2. The Product-Specific Terms or separate agreement should also identify the agreed dispute-resolution process, competent forum or court where legally permissible, and the language of proceedings where relevant.
+
+23.3. Unless the applicable agreement provides another valid process, the parties should first attempt to resolve disputes through good-faith discussions. Mediation or arbitration may be used where agreed by the parties and legally appropriate. Nothing in this section excludes the jurisdiction of a court or authority where that jurisdiction is mandatory under applicable law.
+
+23.4. If the governing-law clause or dispute-resolution provision is absent or invalid, the applicable conflict-of-law rules, mandatory law, and competent authorities determine the result. No particular national law or forum is implied by this License alone.
+
+23.5. International transactions may require a separate agreement identifying the governing law, forum, language, service of notices, and any agreed dispute-resolution process.
+
+## 24. Official Communications and Notices
+
+24.1. Requests for Organizational or Commercial Use, special permissions, License transfers, warranty claims, defect reports, termination notices, and other formal matters must be submitted through the official communication channels designated for the relevant Product or matter.
+
+24.2. GOD may update its official communication channels from time to time. Users should consult the applicable Product page or GOD website for current contact details.
+
+24.3. Legally significant permissions, exceptions, transfers, waivers, amendments, breach notices, and agreements must be recorded in a durable written form and approved or executed by the Authorized Licensor or another person with valid authority for the relevant Product.
+
+24.4. A notice relating to a curable breach must be delivered through a channel reasonably capable of establishing Receipt of Notice. The seven-day cure period in Section 19.2 begins on the date of confirmed or legally deemed receipt, not merely the date on which GOD sends the notice.
+
+24.5. A public statement, informal discussion, or communication from a person without the required authority does not amend this License or grant special rights.
+
+## 25. Severability and Interpretation
+
+25.1. If any provision of this License is found invalid or unenforceable, it must be interpreted or limited to the minimum extent necessary where legally permitted. The remaining provisions continue to apply to the extent they can operate independently.
+
+25.2. Headings are for convenience and do not control interpretation.
+
+25.3. Nothing in this License is intended to waive rights or protections that cannot lawfully be waived.
+
+25.4. Nothing in this License limits mandatory statutory rights, consumer protections, or remedies that applicable law does not permit the parties to exclude or restrict.
+
+## 26. Rights Holder and Contact Information
+
+**Authorized Licensor:** Yousef Yousefi, subject to the rights and authority applicable to the relevant Product  
+**Project / Brand:** Great One Developer (GOD)  
+**Website:** https://greatonedeveloper.ir/  
+**Email:** great.one.developer@gmail.com  
+**Public Standards Repository (published versions only):** https://github.com/Great-One-Developer/GOD-Standards/
+
+The actual Rights Holder for a particular Product, the scope of rights licensed, the Territory, and the person authorized to execute the License must be verified from the relevant Product-Specific Terms and rights records before execution.
+
+---
+
+**End of GOD Software Access License (GOD-SAL) — Version 1.0 — Published General Framework**
